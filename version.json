@@ -1,0 +1,7 @@
+{
+  "version": "2.0.3",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.0.3.zip",
+  "sha256": "7203ecf1007ab33f0f47e83535c914ea1e442c3ef03a85e9346f2b01902af0ce",
+  "encoding": "raw",
+  "release_notes": "Fix wmic cho Windows 11, onefile build"
+}
