@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.1.1.zip",
-  "sha256": "2a61aac8245f12a3f101884deb9c533891b0cb970e1d7f523d0d87b34bfdeb2f",
+  "version": "2.1.2",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.1.2.zip",
+  "sha256": "80bb9d3bcd3c589c42f88c6ac2ed2e3624b70b81cd39c224481e2bb53ca5fe19",
   "encoding": "raw",
-  "release_notes": "feat: them cot ngan sach (budget) vao cau hinh"
+  "release_notes": "fix: revert cot ngan sach khi bo tick"
 }
