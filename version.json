@@ -1,7 +1,7 @@
 {
   "version": "2.0.4",
   "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.0.4.zip",
-  "sha256": "0e82eeaebff598aeea4f64fa4c8ca2407e5c6735f7050bd77b05605e11fa1b3f",
+  "sha256": "a03ea4181e678349bebfacfa16a38c1bc716529392cc20774af6743e0bdcd9f0",
   "encoding": "raw",
-  "release_notes": "Thêm toggle bật/tắt cột FB"
+  "release_notes": "Fix updater cho onefile"
 }
