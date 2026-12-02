@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.0.4.zip",
-  "sha256": "a03ea4181e678349bebfacfa16a38c1bc716529392cc20774af6743e0bdcd9f0",
+  "version": "2.0.5",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-myxtools-updates/main/releases/xtools-2.0.5.zip",
+  "sha256": "39cbaa5681b96f602a4a36484d15f6308b5f087c967cd32989b7ce19d352ed89",
   "encoding": "raw",
-  "release_notes": "Fix updater cho onefile"
+  "release_notes": "Fix updater: dung sys.argv[0] cho Nuitka onefile"
 }
